@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+
+/* CSS Gerais */
+* {
+    box-sizing: border-box;
+    margin: 0;
+
+    font-family: 'VT323', monospace;
+}
+
+body {
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    background-color: rgb(8, 98, 182);
+}
+
+.calcada {
+    display: flex;
+    flex: 1;
+    justify-content: space-around;
+    align-items: flex-end;
+
+    border-bottom: 10px solid #fff;
+}
+
+/* Controles */
+.controles {
+    height: 100px;
+    padding: 15px;
+    margin-bottom: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+
+    background-color: #222;
+}
+
+.controles .mostrador {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #22f522;
+    border: 10px solid #666;
+    border-radius: 15px;
+
+    height: 100%;
+    width: 150px;
+    
+    font-size: 2.1rem;
+}
+
+.controles button {
+    height: 70px;
+    width: 70px;
+    
+    border: 6px solid #999;
+    border-radius: 50%;
+
+    font-size: 2rem;
+}
+
+.controles button.destaque {
+    border-color: yellow;
+}
+
+/* Rua */
+.rua {
+    display: flex;
+    align-items: center;
+    gap: 45px;
+
+    padding: 0 15px;
+    height: 100px;
+
+    background-color: rgb(77, 76, 76);
+}
+
+.rua > .faixa {
+    flex: 1;
+    height: 10px;
+    background-color: #DDD;
+    border-radius: 5px;
+}
+
+/* Arvore */
+.arvore { 
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+}
+
+.arvore::before {
+    content: "";
+
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+
+    background-color: green;
+}
+
+.arvore::after {
+    content: "";
+
+    width: 20px;
+    height: 100px;
+    background-color: #4d3131;
+}
+
+/* Predio */
+.predio {
+    display: flex;
+    gap: 10px;
+
+    height: 100%;
+    width: 500px;
+
+    background-color: #15bdc9;
+    border-radius: 25px 25px 0 0;
+    overflow: hidden;
+}
+
+.coluna {
+    display: flex;
+    flex-direction: column;
+    flex: 2;
+
+    background-color: #0006;
+}
+
+.andar {
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+
+    flex: 1;
+
+    border-bottom: 2px solid #fff;
+}
+
+.porta {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+
+    padding: 5%;
+    width: 35%;
+    height: 80%;
+
+    border: solid 5px #fff6;
+    border-bottom: none;
+    background-color: brown;
+}
+
+.porta::after {
+    content: "";
+
+    width: 30%;
+    height: 15%;
+
+    border-radius: 5px;
+    background-color: #fff9;
+}
+
+.terreo {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex: 1;
+
+    border-bottom: 2px solid transparent;
+}
+
+.janela {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+
+    background-color: #068888;
+    border: solid 5px #fffc;
+
+    height: 50%;
+    width: 40%;
+}
+
+.janela::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+
+    height: 100%;
+    width: 0.5px;
+
+    border: 1px solid #fffc;
+}
+
+.janela::before {
+    content: "";
+
+    position: absolute;
+    left: 0;
+
+    height: 0.5px;
+    width: 100%;
+
+    border: 1px solid #fffc;
+}
+
+.fosso {
+    position: relative;
+
+    display: flex;
+    flex: 1;
+
+    justify-content: center;
+    align-items: flex-end;
+
+    background-color: #fff9;
+}
+
+.elevador {
+    position: absolute;
+
+    border: 3px solid black;
+    border-top-width: 10px;
+
+    background-color: #fffa;
+    width: 80%;
+}
